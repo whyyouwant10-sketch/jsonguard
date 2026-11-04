@@ -1,0 +1,4 @@
+{
+  "url": "https://example.test", // safe comment
+  "value": 1 /* safe block comment */
+}
