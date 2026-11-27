@@ -5,6 +5,20 @@
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/whyyouwant10-sketch/jsonguard.git"
+  },
+  "homepage": "https://github.com/whyyouwant10-sketch/jsonguard#readme",
+  "bugs": {
+    "url": "https://github.com/whyyouwant10-sketch/jsonguard/issues"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
   "bin": {
     "jsonguard": "dist/cli.js"
   },
